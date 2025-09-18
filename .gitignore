@@ -43,8 +43,6 @@ Thumbs.db
 # Avalonia / Xamarin / Android specific
 *.apk
 *.aab
-*.aar
-*.jar
 *.dex
 
 # Generated NuGet packages from pack
