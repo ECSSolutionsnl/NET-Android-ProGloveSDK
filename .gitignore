@@ -1,0 +1,51 @@
+# VS Code settings
+.vscode/
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+/bin/
+/obj/
+/out/
+
+# NuGet packages
+*.nupkg
+*.snupkg
+packages/
+
+# Rider specific
+.idea/
+
+# DotNet cache
+project.lock.json
+project.fragment.lock.json
+artifacts/
+*.dotCover
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.old
+*.orig
+*.tmp
+*.swp
+
+# Avalonia / Xamarin / Android specific
+*.apk
+*.aab
+*.aar
+*.jar
+*.dex
+
+# Generated NuGet packages from pack
+*.nupkg

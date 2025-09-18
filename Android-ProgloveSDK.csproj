@@ -1,0 +1,63 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net8.0-android</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <OutputType>Library</OutputType>
+        <RootNamespace>AndroidProgloveSDK</RootNamespace>
+        <PackageId>Android-ProgloveSDK</PackageId>
+        <Version>1.9.2</Version>
+        <Authors>ECS Solutions, Rick Kock</Authors>
+        <Description>ProGloveSDK Binding for Avalonia.Android</Description>
+        <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+        <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    </PropertyGroup>
+    
+    <ItemGroup>
+      <LibraryProjectZip Include="connect-sdk-1.9.2.aar" />
+      <AndroidLibrary Remove="protobuf-javalite-3.17.3.jar" />
+      <None Include="protobuf-javalite-3.17.3.jar">
+        <Pack>true</Pack>
+        <PackagePath>lib\native\android</PackagePath>
+        <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      </None>
+      <AndroidLibrary Remove="aidlconnect-1.10.2.aar" />
+      <None Include="aidlconnect-1.10.2.aar">
+        <Pack>true</Pack>
+        <PackagePath>lib\native\android</PackagePath>
+        <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      </None>
+      <AndroidLibrary Remove="annotations-13.0.jar" />
+      <None Include="annotations-13.0.jar">
+        <Pack>true</Pack>
+        <PackagePath>lib\native\android</PackagePath>
+        <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      </None>
+      <AndroidLibrary Remove="kotlin-stdlib-1.7.21.jar" />
+      <None Include="kotlin-stdlib-1.7.21.jar">
+        <Pack>true</Pack>
+        <PackagePath>lib\native\android</PackagePath>
+        <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      </None>
+      <AndroidLibrary Remove="kotlin-stdlib-common-1.7.21.jar" />
+      <None Include="kotlin-stdlib-common-1.7.21.jar">
+        <Pack>true</Pack>
+        <PackagePath>lib\native\android</PackagePath>
+        <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      </None>
+      <AndroidLibrary Remove="kotlin-stdlib-jdk7-1.7.21.jar" />
+      <None Include="kotlin-stdlib-jdk7-1.7.21.jar">
+        <Pack>true</Pack>
+        <PackagePath>lib\native\android</PackagePath>
+        <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      </None>
+      <AndroidLibrary Remove="kotlinx-coroutines-core-1.2.1.jar" />
+      <None Include="kotlinx-coroutines-core-1.2.1.jar">
+        <Pack>true</Pack>
+        <PackagePath>lib\native\android</PackagePath>
+        <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      </None>
+    </ItemGroup>
+    
+</Project>
